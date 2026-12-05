@@ -57,3 +57,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **47254541402 / s02 / score 180** - Add additive s02 retryQueue module (enqueue/process/backoff/dead-letter) with its own self-contained jest suite. 
   - learned: Past 20 failures correlate with touching unseen shared files (tests/s02.test.js, src/s02/index.js); the only prior KEEP used a purely additive new module+test file pattern, so this run strictly follows that safe pattern. 
   - next: Once current src/s02/index.js contents are visible without risk, wire retryQueue into the sandbox client's webhook delivery path for end-to-end retry handling. 
+- **47507837467 / s02 / score 202** - Add additive s02 deviceRegistry module (provider capabilities, per-user device register/unregister) with its own jest suite. 
+  - learned: The only prior KEEP used a purely additive new module+test file, so repeating that safe pattern avoids drift risk from unseen existing s02 files. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire deviceRegistry into the sandbox client's connect/disconnect flow for capability-aware webhook validation. 

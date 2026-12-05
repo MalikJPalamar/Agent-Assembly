@@ -107,3 +107,4 @@ date	run_id	spec	change	score	prev_best	verdict
 2026-12-01	46716248191	s02	builder=failure reviewer=skipped	0	164	DISCARD
 2026-12-02	46998165335	s02	builder=failure reviewer=skipped	0	164	DISCARD
 2026-12-04	47254541402	s02	Add additive s02 retryQueue module (enqueue/process/backoff/dead-letter) with its own self-contained jest suite. 	180	164	KEEP
+2026-12-05	47507837467	s02	Add additive s02 deviceRegistry module (provider capabilities, per-user device register/unregister) with its own jest suite. 	202	180	KEEP
