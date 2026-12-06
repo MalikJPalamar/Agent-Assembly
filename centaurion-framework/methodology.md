@@ -60,3 +60,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **47507837467 / s02 / score 202** - Add additive s02 deviceRegistry module (provider capabilities, per-user device register/unregister) with its own jest suite. 
   - learned: The only prior KEEP used a purely additive new module+test file, so repeating that safe pattern avoids drift risk from unseen existing s02 files. 
   - next: Once current src/s02/index.js contents are visible without risk, wire deviceRegistry into the sandbox client's connect/disconnect flow for capability-aware webhook validation. 
+- **47635291783 / s02 / score 226** - Add additive s02 dataQuality module (normalize/dedupe/outliers/completeness/hourly aggregation) with its own jest suite. 
+  - learned: The only prior KEEPs used purely additive new module+test file pairs, so repeating that safe pattern avoids drift risk from unseen existing s02 files while still growing passing test count. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire dataQuality helpers into the sandbox client's webhook ingest pipeline for end-to-end data cleaning. 
