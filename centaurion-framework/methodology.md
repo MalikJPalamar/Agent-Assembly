@@ -66,3 +66,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **47805173438 / s02 / score 237** - Add additive s02 syncScheduler module (due-job scheduling, pause/resume, run tracking) with its own jest suite. 
   - learned: The only prior KEEPs used purely additive new module+test file pairs, so repeating that safe pattern avoids drift risk from unseen existing s02 files while still growing passing test count. 
   - next: Once current src/s02/index.js contents are visible without risk, wire syncScheduler into the sandbox client's connect flow to drive periodic webhook polling. 
+- **48063233343 / s02 / score 261** - Add additive s02 alertRules module (threshold rules, cooldown-aware AlertManager, severity aggregation) with its own jest suite. 
+  - learned: The only prior KEEPs used purely additive new module+test file pairs, so repeating that safe pattern avoids drift risk from unseen existing s02 files while still growing passing test count. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire alertRules.AlertManager into the sandbox client's webhook ingest pipeline for real-time anomaly alerting. 
