@@ -69,3 +69,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **48063233343 / s02 / score 261** - Add additive s02 alertRules module (threshold rules, cooldown-aware AlertManager, severity aggregation) with its own jest suite. 
   - learned: The only prior KEEPs used purely additive new module+test file pairs, so repeating that safe pattern avoids drift risk from unseen existing s02 files while still growing passing test count. 
   - next: Once current src/s02/index.js contents are visible without risk, wire alertRules.AlertManager into the sandbox client's webhook ingest pipeline for real-time anomaly alerting. 
+- **48591319074 / s02 / score 298** - Add additive s02 notificationPreferences module (channels, quiet hours, PreferenceStore) with its own self-contained jest suite. 
+  - learned: The only reliably kept s02 pattern is purely additive new module+test file pairs, since prior higher-scoring run with unseen diffing risk was discarded. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire notificationPreferences.shouldNotify into the alertRules/syncScheduler pipeline for notification delivery gating. 
