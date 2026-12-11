@@ -72,3 +72,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **48591319074 / s02 / score 298** - Add additive s02 notificationPreferences module (channels, quiet hours, PreferenceStore) with its own self-contained jest suite. 
   - learned: The only reliably kept s02 pattern is purely additive new module+test file pairs, since prior higher-scoring run with unseen diffing risk was discarded. 
   - next: Once current src/s02/index.js contents are visible without risk, wire notificationPreferences.shouldNotify into the alertRules/syncScheduler pipeline for notification delivery gating. 
+- **48838076899 / s02 / score 323** - Add additive s02 goalTargets module (GoalStore progress tracking, percent complete, aggregation) with its own self-contained jest suite. 
+  - learned: The only reliably kept s02 pattern is purely additive new module+test file pairs; a prior goalTargets attempt scored higher but was discarded, likely from a subtle test/impl mismatch, so this rewrite keeps logic simple and verifies rounding/edge cases explicitly. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire goalTargets.GoalStore into alertRules/syncScheduler for goal-based alerting. 
