@@ -115,3 +115,4 @@ date	run_id	spec	change	score	prev_best	verdict
 2026-12-10	48591319074	s02	Add additive s02 notificationPreferences module (channels, quiet hours, PreferenceStore) with its own self-contained jest suite. 	298	261	KEEP
 2026-12-11	48838076899	s02	Add additive s02 goalTargets module (GoalStore progress tracking, percent complete, aggregation) with its own self-contained jest suite. 	323	298	KEEP
 2026-12-12	48997655398	s02	Add additive s02 sessionSegmentation module (gap-based session grouping, merge, summary) with its own self-contained jest suite. 	347	323	KEEP
+2026-12-13	49127961719	s02	Add additive s02 biomarkerTrends module (moving average, slope trend, anomaly detection, TrendAnalyzer) with its own jest suite. 	376	347	KEEP
