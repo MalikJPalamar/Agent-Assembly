@@ -84,3 +84,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **49339797300 / s02 / score 400** - Add additive s02 streakTracker module (daily compliance streaks, longest streak, weekly summary) with its own jest suite. 
   - learned: The only reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
   - next: Once current src/s02/index.js contents are visible without risk, wire streakTracker into notificationPreferences/alertRules for streak-based motivational nudges. 
+- **49648150669 / s02 / score 422** - Add additive s02 sleepQualityScore module (session scoring, grading, SleepTracker aggregation) with its own jest suite. 
+  - learned: The only reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire sleepQualityScore.SleepTracker into streakTracker/notificationPreferences for sleep-based compliance nudges. 
