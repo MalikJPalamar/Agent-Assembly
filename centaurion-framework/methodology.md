@@ -87,3 +87,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **49648150669 / s02 / score 422** - Add additive s02 sleepQualityScore module (session scoring, grading, SleepTracker aggregation) with its own jest suite. 
   - learned: The only reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
   - next: Once current src/s02/index.js contents are visible without risk, wire sleepQualityScore.SleepTracker into streakTracker/notificationPreferences for sleep-based compliance nudges. 
+- **49804099862 / s02 / score 449** - Add additive s02 hydrationTracker module (unit-aware intake logging, daily goals, weekly summary) with its own jest suite. 
+  - learned: The only reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire hydrationTracker.HydrationStore into goalTargets/notificationPreferences for hydration-based nudges. 
