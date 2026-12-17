@@ -119,3 +119,4 @@ date	run_id	spec	change	score	prev_best	verdict
 2026-12-14	49339797300	s02	Add additive s02 streakTracker module (daily compliance streaks, longest streak, weekly summary) with its own jest suite. 	400	376	KEEP
 2026-12-15	49648150669	s02	Add additive s02 sleepQualityScore module (session scoring, grading, SleepTracker aggregation) with its own jest suite. 	422	400	KEEP
 2026-12-16	49804099862	s02	Add additive s02 hydrationTracker module (unit-aware intake logging, daily goals, weekly summary) with its own jest suite. 	449	422	KEEP
+2026-12-17	50005911605	s02	Add additive s02 heartRateZones module (zone boundary calc, HR classification, ZoneTracker) with its own self-contained jest suite. 	470	449	KEEP
