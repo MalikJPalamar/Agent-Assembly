@@ -93,3 +93,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **50005911605 / s02 / score 470** - Add additive s02 heartRateZones module (zone boundary calc, HR classification, ZoneTracker) with its own self-contained jest suite. 
   - learned: The only reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
   - next: Once current src/s02/index.js contents are visible without risk, wire heartRateZones.ZoneTracker into sessionSegmentation/biomarkerTrends for workout-intensity-aware session summaries. 
+- **50459678950 / s02 / score 496** - Add additive s02 medicationAdherence module (dose status classification, adherence rate, AdherenceTracker) with its own jest suite. 
+  - learned: The only reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire medicationAdherence.AdherenceTracker into alertRules/notificationPreferences for missed-dose alerting. 
