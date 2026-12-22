@@ -124,3 +124,4 @@ date	run_id	spec	change	score	prev_best	verdict
 2026-12-19	50459678950	s02	Add additive s02 medicationAdherence module (dose status classification, adherence rate, AdherenceTracker) with its own jest suite. 	496	470	KEEP
 2026-12-20	50597034251	s02	builder=failure reviewer=skipped	0	496	DISCARD
 2026-12-21	50759296494	s02	Add additive s02 workoutClassifier module (intensity/type classification, WorkoutClassifier summary) with its own jest suite. 	517	496	KEEP
+2026-12-22	51010486307	s02	Add additive s02 caloriesEstimator module (MET-based calorie estimation, intensity classification, CalorieTracker) with its own jest suite. 	544	517	KEEP

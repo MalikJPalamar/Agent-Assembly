@@ -99,3 +99,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **50759296494 / s02 / score 517** - Add additive s02 workoutClassifier module (intensity/type classification, WorkoutClassifier summary) with its own jest suite. 
   - learned: The reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
   - next: Once current src/s02/index.js contents are visible without risk, wire workoutClassifier.WorkoutClassifier into sessionSegmentation/heartRateZones for workout-aware session tagging. 
+- **51010486307 / s02 / score 544** - Add additive s02 caloriesEstimator module (MET-based calorie estimation, intensity classification, CalorieTracker) with its own jest suite. 
+  - learned: The reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire caloriesEstimator.CalorieTracker into goalTargets/hydrationTracker for calorie-burn-based daily goal tracking. 
