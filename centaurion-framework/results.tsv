@@ -127,3 +127,4 @@ date	run_id	spec	change	score	prev_best	verdict
 2026-12-22	51010486307	s02	Add additive s02 caloriesEstimator module (MET-based calorie estimation, intensity classification, CalorieTracker) with its own jest suite. 	544	517	KEEP
 2026-12-23	51284671396	s02	Add additive s02 batteryMonitor module (level classification, charge threshold, BatteryTracker) with its own self-contained jest suite. 	570	544	DISCARD
 2026-12-24	51543661155	s02	Add additive s02 oxygenSaturation module (SpO2 classification, SpO2Tracker summary) with its own jest suite. 	560	544	KEEP
+2026-12-25	51755827925	s02	Add additive s02 respiratoryRate module (breathing-rate classification, RespiratoryTracker summary) with its own jest suite. 	580	560	DISCARD
