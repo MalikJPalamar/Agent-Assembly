@@ -105,3 +105,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **51543661155 / s02 / score 560** - Add additive s02 oxygenSaturation module (SpO2 classification, SpO2Tracker summary) with its own jest suite. 
   - learned: The reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
   - next: Once current src/s02/index.js contents are visible without risk, wire oxygenSaturation.SpO2Tracker into alertRules/notificationPreferences for low-SpO2 alerting. 
+- **51919609771 / s02 / score 598** - Add additive s02 bloodPressure module (BP category classification, BPTracker trend/average summary) with its own jest suite. 
+  - learned: The reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire bloodPressure.BPTracker into alertRules/notificationPreferences for hypertension-stage alerting. 
