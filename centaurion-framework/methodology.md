@@ -114,3 +114,6 @@ CS = 0.40 x PA + 0.30 x US + 0.30 x SE
 - **52487293722 / s02 / score 656** - Add additive s02 stepCounter module (activity-level classification, goal progress, StepTracker aggregation) with its own jest suite. 
   - learned: The reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
   - next: Once current src/s02/index.js contents are visible without risk, wire stepCounter.StepTracker into goalTargets/caloriesEstimator for combined daily-activity goal dashboards. 
+- **52935195091 / s02 / score 680** - Add additive s02 vo2MaxEstimator module (VO2max estimation, fitness classification, VO2Tracker) with its own jest suite. 
+  - learned: The reliably kept s02 pattern remains purely additive new module+test file pairs that never touch unseen shared files like index.js or tests/s02.test.js. 
+  - next: Once current src/s02/index.js contents are visible without risk, wire vo2MaxEstimator.VO2Tracker into workoutClassifier/heartRateZones for fitness-aware workout intensity scaling. 
