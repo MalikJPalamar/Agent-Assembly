@@ -134,3 +134,4 @@ date	run_id	spec	change	score	prev_best	verdict
 2026-12-29	52487293722	s02	Add additive s02 stepCounter module (activity-level classification, goal progress, StepTracker aggregation) with its own jest suite. 	656	618	KEEP
 2026-12-30	52716394291	s02	Add additive s02 caffeineTracker module (intake logging, limit checks, daily/weekly summaries) with its own jest suite. 	690	656	DISCARD
 2026-12-31	52935195091	s02	Add additive s02 vo2MaxEstimator module (VO2max estimation, fitness classification, VO2Tracker) with its own jest suite. 	680	656	KEEP
+2027-01-01	53118093010	s02	Add additive s02 trainingLoad module (session load, ACWR acute:chronic risk classification, TrainingLoadTracker) with its own jest suite. 	723	680	KEEP
